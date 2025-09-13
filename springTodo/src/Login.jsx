@@ -69,10 +69,10 @@ let Login = () => {
             src={rolling}
             alt=""
           />
-        )}
+        )}   
       </div>
       <Link to="/register" className="text-blue-600 text-center block mt-3">
-        Register
+        Register.
       </Link>
     </form>
   );
